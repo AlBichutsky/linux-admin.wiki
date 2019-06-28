@@ -5,6 +5,8 @@ http://file.allitebooks.com/20180908/Introducing%20InnoDB%20Cluster.pdf
 
 https://mysqlserverteam.com/mysql-innodb-cluster-8-0-a-hands-on-tutorial/
 
+https://mysqlrelease.com/2018/03/docker-compose-setup-for-innodb-cluster/
+
 ## Инициализация кластера mysql innodb
 
 Все действия производятся на хосте mysql-shell
