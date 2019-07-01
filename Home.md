@@ -13,3 +13,6 @@ https://postgrespro.ru/education/courses/DBA3
 
 mysql:
 git@github.com:erlong15/otus-mysql-multimaster-stand.git
+
+gfs
+https://www.mankier.com/8/fence_vbox
