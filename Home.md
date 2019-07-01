@@ -7,3 +7,6 @@ https://otus.ru/nest/post/638/
 
 34:
 https://silvinux.wordpress.com/2016/01/21/2-nodes-rhel-cluster-suite-centos7rhel7-02-fencing-cconfiguration/
+
+postgres:
+https://postgrespro.ru/education/courses/DBA3
