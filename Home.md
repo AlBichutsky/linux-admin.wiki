@@ -10,3 +10,6 @@ https://silvinux.wordpress.com/2016/01/21/2-nodes-rhel-cluster-suite-centos7rhel
 
 postgres:
 https://postgrespro.ru/education/courses/DBA3
+
+mysql:
+git@github.com:erlong15/otus-mysql-multimaster-stand.git
