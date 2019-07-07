@@ -16,3 +16,13 @@ git@github.com:erlong15/otus-mysql-multimaster-stand.git
 
 gfs
 https://www.mankier.com/8/fence_vbox
+
+nginx
+проверить конфиг 
+```
+nginx -t
+```
+Перечитать новый конфин
+```
+nginx -s reload
+```
