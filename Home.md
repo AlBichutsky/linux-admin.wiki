@@ -29,3 +29,5 @@ nginx -s reload
 
 ceph
 http://onreader.mdl.ru/LearningCeph/content/index.html
+
+http://docs.ceph.com/docs/mimic/
