@@ -26,3 +26,6 @@ nginx -t
 ```
 nginx -s reload
 ```
+
+ceph
+http://onreader.mdl.ru/LearningCeph/content/index.html
