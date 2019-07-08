@@ -35,3 +35,8 @@ http://docs.ceph.com/docs/mimic/
 echo  'osd pool default size = 2' >> ceph.conf
 echo 'mon_clock_drift_allowed = 1' >> ceph.conf
 ceph-deploy install --release=luminous ceph-admin ceph-server-1 ceph-server-2 ceph-server-3 ceph-client
+
+VSAN
+ceph-deploy admin ceph-admin ceph-server-1 ceph-server-2 ceph-server-3 ceph-client
+
+ceph-deploy osd prepare ceph-server-2:/var/local/osd0 ceph-server-3:/var/local/osd1
