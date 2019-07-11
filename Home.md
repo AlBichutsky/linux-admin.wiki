@@ -44,3 +44,8 @@ ceph-deploy osd prepare ceph-server-2:/var/local/osd0 ceph-server-3:/var/local/o
 GFGluster
 git@github.com:erlong15/otus-gluster.git
 ansible-galaxy install geerlingguy.glusterfs
+
+Official integration with the Prometheus exporters 
+https://www.zabbix.com/integrations/prometheus
+debian
+https://download.gluster.org/pub/gluster/glusterfs/LATEST/Debian/
