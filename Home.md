@@ -43,3 +43,4 @@ ceph-deploy osd prepare ceph-server-2:/var/local/osd0 ceph-server-3:/var/local/o
 
 GFGluster
 git@github.com:erlong15/otus-gluster.git
+ansible-galaxy install geerlingguy.glusterfs
