@@ -51,3 +51,5 @@ debian
 https://download.gluster.org/pub/gluster/glusterfs/LATEST/Debian/
 
 mount.glusterfs 192.168.70.151:/distr-vol /mnt/vol2/
+
+https://otus.ru/nest/post/283/
