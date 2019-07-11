@@ -40,3 +40,6 @@ VSAN
 ceph-deploy admin ceph-admin ceph-server-1 ceph-server-2 ceph-server-3 ceph-client
 
 ceph-deploy osd prepare ceph-server-2:/var/local/osd0 ceph-server-3:/var/local/osd1
+
+GFGluster
+git@github.com:erlong15/otus-gluster.git
