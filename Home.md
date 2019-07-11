@@ -49,3 +49,5 @@ Official integration with the Prometheus exporters
 https://www.zabbix.com/integrations/prometheus
 debian
 https://download.gluster.org/pub/gluster/glusterfs/LATEST/Debian/
+
+mount.glusterfs 192.168.70.151:/distr-vol /mnt/vol2/
