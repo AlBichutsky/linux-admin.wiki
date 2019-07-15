@@ -53,3 +53,7 @@ https://download.gluster.org/pub/gluster/glusterfs/LATEST/Debian/
 mount.glusterfs 192.168.70.151:/distr-vol /mnt/vol2/
 
 https://otus.ru/nest/post/283/
+
+postgres:
+curl http://35.222.177.19:2379/v2/keys/service/otus-2/leader
+gfhjkm
