@@ -63,3 +63,5 @@ ansible:
 ansible-config list -c ansible.cfg
 посмотреть записи из hosts в jason
 ansible-inventory --list staging/hosts
+
+ansible-inventory --graph
