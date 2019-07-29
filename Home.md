@@ -65,3 +65,5 @@ ansible-config list -c ansible.cfg
 ansible-inventory --list staging/hosts
 
 ansible-inventory --graph
+
+ansible -m setup
