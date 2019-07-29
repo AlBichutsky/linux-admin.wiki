@@ -60,4 +60,4 @@ gfhjkm
 
 ansible:
 посмотреть текущие значения:
-ansible-config -c ansible.cfg
+ansible-config list -c ansible.cfg
