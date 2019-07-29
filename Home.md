@@ -61,3 +61,4 @@ gfhjkm
 ansible:
 посмотреть текущие дефолтные значения переменных:
 ansible-config list -c ansible.cfg
+ansible-inventory --list staging/hosts
