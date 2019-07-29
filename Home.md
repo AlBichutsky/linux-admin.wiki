@@ -59,5 +59,5 @@ curl http://35.222.177.19:2379/v2/keys/service/otus-2/leader
 gfhjkm
 
 ansible:
-посмотреть текущие значения:
+посмотреть текущие дефолтные значения переменных:
 ansible-config list -c ansible.cfg
