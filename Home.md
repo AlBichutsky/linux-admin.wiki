@@ -57,3 +57,7 @@ https://otus.ru/nest/post/283/
 postgres:
 curl http://35.222.177.19:2379/v2/keys/service/otus-2/leader
 gfhjkm
+
+ansible:
+посмотреть текущие значения:
+ansible-config -c ansible.cfg
