@@ -69,7 +69,7 @@ ansible-inventory --graph
 ansible -m setup
 
 Vagrantfile от Владимира:
-
+```
 Vagrant.configure(2) do |config|
 
   config.vm.define "etcd-1" do |subconfig|
@@ -109,3 +109,4 @@ Vagrant.configure(2) do |config|
   config.vm.provision "file", source: "~/.ssh/id_rsa.pub", destination: "~/.ssh/authorized_keys"  
 
 end
+```
