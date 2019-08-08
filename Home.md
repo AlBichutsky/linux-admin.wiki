@@ -143,4 +143,47 @@ etcd-1 ansible_host=192.168.50.11
 etcd-2 ansible_host=192.168.50.12
 etcd-3 ansible_host=192.168.50.13
 ```
+От wildway
 
+```
+# -*- mode: ruby -*-
+# vim: set ft=ruby :
+
+MACHINES = {
+  :"ipaserver" => {
+    :box_name => "centos/7",
+    :ip_addr => "192.168.11.250",
+    :memory => "2048",
+    :shell => "ipaserver.sh",
+    :ansible => "ipaserver.yml"
+  },
+  :"ipaclient" => {
+    :box_name => "centos/7",
+    :ip_addr => "192.168.11.251",
+    :memory => "256",
+    :shell => "ipaclient.sh",
+    :ansible => "ipaclient.yml"
+  }
+}
+
+Vagrant.configure("2") do |config|
+
+  MACHINES.each do |boxname, boxconfig|
+
+    config.vm.define boxname do |box|
+      box.vm.box = boxconfig[:box_name]
+      box.vm.host_name = boxname.to_s
+      box.vm.network "private_network", ip: boxconfig[:ip_addr]
+      box.vm.provision "shell", path: "shell/" + boxconfig[:shell]
+      box.vm.provider "virtualbox" do |vb|
+        vb.name = boxname.to_s
+        vb.memory = boxconfig[:memory]
+      end
+      box.vm.provision "ansible_local" do |ansible|
+        ansible.playbook = "ansible/" + boxconfig[:ansible]
+        end
+      box.vm.provision "shell", path: "shell/test_task.sh"
+    end
+  end
+end
+```
