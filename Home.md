@@ -67,3 +67,45 @@ ansible-inventory --list staging/hosts
 ansible-inventory --graph
 
 ansible -m setup
+
+Vagrantfile от Владимира:
+
+Vagrant.configure(2) do |config|
+
+  config.vm.define "etcd-1" do |subconfig|
+    subconfig.vm.box = "centos/7"
+    subconfig.vm.hostname="etcd-1"
+    subconfig.vm.network :private_network, ip: "192.168.50.11"
+    subconfig.vm.provider "virtualbox" do |vb|
+      vb.memory = "1024"
+      vb.cpus = "1"
+    end
+  end
+
+  config.vm.define "etcd-2" do |subconfig|
+    subconfig.vm.box = "centos/7"
+    subconfig.vm.hostname="etcd-2"
+    subconfig.vm.network :private_network, ip: "192.168.50.12"
+    subconfig.vm.provider "virtualbox" do |vb|
+      vb.memory = "1024"
+      vb.cpus = "1"
+    end
+  end
+
+  config.vm.define "etcd-3" do |subconfig|
+    subconfig.vm.box = "centos/7"
+    subconfig.vm.hostname="etcd-3"
+    subconfig.vm.network :private_network, ip: "192.168.50.13"
+    subconfig.vm.provider "virtualbox" do |vb|
+      vb.memory = "1024"
+      vb.cpus = "1"
+    end
+  end
+
+
+
+  config.ssh.insert_key = false 
+  config.ssh.private_key_path = ['~/.vagrant.d/insecure_private_key', '~/.ssh/id_rsa']
+  config.vm.provision "file", source: "~/.ssh/id_rsa.pub", destination: "~/.ssh/authorized_keys"  
+
+end
