@@ -36,5 +36,5 @@ $ ./extract.bash f.txt
 
 ## Решение 2
 ```
-read a b c <<< $(awk -F'|' 'NR==2{print $1 $2 $3}' datax)
+read a b c <<< $(awk -F'|' 'NR==2{print $1 $2 $3}' f.txt)
 ```
