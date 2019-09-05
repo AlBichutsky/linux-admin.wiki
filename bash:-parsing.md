@@ -38,4 +38,7 @@ $ ./extract.bash f.txt
 Записываем значение каждой секции в переменные: a,b,c
 ```
 read a b c <<< $(awk -F'|' 'NR==2{print $1 $2 $3}' f.txt)
+echo $a
+echo $b
+echo $c
 ```
