@@ -9,7 +9,7 @@ f.txt
 ```
 ## Решение 1:
 
-extract.bash
+script.sh
 ```
 file=$1
 target_line=2
@@ -26,8 +26,8 @@ echo $var2
 var3=$(echo $line | cut --delimiter='|' --fields=3)
 echo $var3
 ```
-aaand:
-$ ./extract.bash f.txt
+
+$ ./script.sh f.txt
 ```
 0/0/0/0/a/0
 0/0/0/0/b/0
